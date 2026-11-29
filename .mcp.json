@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "supabase-egitim": {
+      "type": "http",
+      "url": "https://mcp.supabase.com/mcp?project_ref=hqofvwvxwkxklsdpvqtc&read_only=true&features=database"
+    }
+  }
+}

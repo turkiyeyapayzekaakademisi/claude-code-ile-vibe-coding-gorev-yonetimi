@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+/build
+
+# secrets / environment files (never commit)
+.env
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# logs and misc
+npm-debug.log*
+.DS_Store
+
+# personal Claude Code settings
+.claude/settings.local.json
